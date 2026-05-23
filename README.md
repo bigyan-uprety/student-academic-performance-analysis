@@ -35,7 +35,7 @@ The goal is to understand patterns in student data and identify factors that aff
 - Study Hours vs Final Percentage
 
 ### 3. Group Comparison
-- Performance comparison based on gender
+- Performance comparison based on gender.
 
 ### 4. Distribution Analysis
 - Histogram of final percentage
